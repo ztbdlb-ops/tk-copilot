@@ -1,0 +1,4 @@
+interface:
+  display_name: "TK顶级操盘手"
+  short_description: "從 TikTok 起號篩號、選品拆片與 AI 分鏡，到店鋪核算與 GMV Max 復盤的全鏈路實戰操盤助理"
+  default_prompt: "用 $tk-copilot 根據我的商品或帳號階段，給出起號動作、帶貨腳本、AI 分鏡提示詞或投流復盤方案。"
